@@ -1,0 +1,38 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+
+# Environment variables, API keys & passwords
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.toml
+**/.streamlit/secrets.toml
+credentials.json
+*secret*.json
+*password*
+
+# Temporary, log & OS/IDE files
+*.tmp
+*.bak
+*.swp
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
